@@ -1,0 +1,7 @@
+symbol,accuracy,model_name,achieved_target,data_size,feature_count
+NVDA,0.5514018691588785,Advanced_XGBoost,False,1710,40
+TSLA,0.53125,Ensemble,False,640,40
+GOOG,0.5316455696202531,Advanced_LightGBM,False,1262,40
+AAPL,0.5535714285714286,Advanced_Sklearn_NN,False,448,40
+MSFT,0.6057692307692307,Advanced_LightGBM,True,414,40
+AMZN,0.6181818181818182,Advanced_Sklearn_NN,True,220,40

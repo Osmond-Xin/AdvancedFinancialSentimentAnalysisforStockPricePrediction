@@ -1,0 +1,33 @@
+{
+  "Advanced_XGBoost": {
+    "accuracy": 0.6113836100932486,
+    "auc_score": 0.5995291579902285,
+    "cv_mean": 0.5493690174444932,
+    "cv_std": 0.0304560052658481,
+    "best_params": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.1
+    }
+  },
+  "Advanced_LightGBM": {
+    "accuracy": 0.5765707400840869,
+    "auc_score": 0.5121294626852835,
+    "cv_mean": 0.5671689668850972,
+    "cv_std": 0.020673308164501164,
+    "best_params": {
+      "n_estimators": 150,
+      "max_depth": 5,
+      "learning_rate": 0.12
+    }
+  },
+  "Ensemble": {
+    "accuracy": 0.6166212062903293,
+    "auc_score": 0.6330163629839867,
+    "cv_mean": 0.5980533275389942,
+    "cv_std": 0.01639273017604581,
+    "best_params": {
+      "voting": "soft"
+    }
+  }
+}

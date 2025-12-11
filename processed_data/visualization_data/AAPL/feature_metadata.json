@@ -1,0 +1,49 @@
+{
+  "selected_features": [
+    "Close",
+    "Volume",
+    "RSI_14",
+    "MACD",
+    "BB_upper",
+    "BB_lower",
+    "combined_joy_avg",
+    "combined_anger_avg",
+    "combined_fear_avg",
+    "emotion_intensity",
+    "news_count"
+  ],
+  "total_features": 40,
+  "feature_categories": {
+    "price_features": [
+      "Close"
+    ],
+    "volume_features": [
+      "Volume"
+    ],
+    "technical_features": [
+      "RSI_14",
+      "MACD",
+      "BB_upper",
+      "BB_lower"
+    ],
+    "emotion_features": [
+      "combined_joy_avg",
+      "combined_anger_avg",
+      "combined_fear_avg",
+      "emotion_intensity"
+    ],
+    "time_features": [
+      "news_count"
+    ]
+  },
+  "target_info": {
+    "class_distribution": {
+      "0": 72,
+      "1": 128
+    },
+    "class_names": {
+      "0": "Down",
+      "1": "Up"
+    }
+  }
+}

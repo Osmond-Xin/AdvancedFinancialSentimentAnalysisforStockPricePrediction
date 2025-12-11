@@ -1,0 +1,126 @@
+{
+  "validation_timestamp": "2025-08-11T00:58:49.680546",
+  "overall_status": "NOT_READY",
+  "details": {
+    "database_connectivity": true,
+    "required_files": {
+      "enhanced_analysis_all_stocks_results.csv": {
+        "exists": true,
+        "path": "processed_data/enhanced_analysis_all_stocks_results.csv",
+        "size": 380,
+        "modified": "2025-08-11 00:54:06"
+      },
+      "stock_data_summary.csv": {
+        "exists": true,
+        "path": "processed_data/streamlit_data/stock_data_summary.csv",
+        "size": 802,
+        "modified": "2025-08-11 00:47:31"
+      },
+      "all_stocks_emotion_timeseries.csv": {
+        "exists": true,
+        "path": "processed_data/streamlit_data/all_stocks_emotion_timeseries.csv",
+        "size": 1337788,
+        "modified": "2025-08-11 00:57:51"
+      },
+      "sample_news_with_emotions.csv": {
+        "exists": true,
+        "path": "processed_data/streamlit_data/sample_news_with_emotions.csv",
+        "size": 127058,
+        "modified": "2025-08-11 00:47:36"
+      },
+      "dataset_overview.json": {
+        "exists": true,
+        "path": "processed_data/streamlit_data/dataset_overview.json",
+        "size": 1172,
+        "modified": "2025-08-11 00:47:36"
+      }
+    },
+    "data_quality": {
+      "model_results": {
+        "stocks_count": 6,
+        "expected_stocks": 6,
+        "accuracy_range": {
+          "min": 0.53125,
+          "max": 0.6181818181818182,
+          "mean": 0.5653033193836016
+        },
+        "target_achievement": 2,
+        "complete": true
+      },
+      "visualization_data": {
+        "available_stocks": [
+          "NVDA",
+          "TSLA",
+          "GOOG",
+          "AAPL",
+          "MSFT",
+          "AMZN"
+        ],
+        "complete": true,
+        "missing_stocks": []
+      }
+    },
+    "visualization_readiness": {
+      "pages_ready": {
+        "Project Overview": {
+          "ready": true,
+          "missing": []
+        },
+        "Historical Data Explorer": {
+          "ready": false,
+          "missing": [
+            "emotion timeseries"
+          ]
+        },
+        "Sentiment Analysis": {
+          "ready": true,
+          "missing": []
+        },
+        "Feature Engineering": {
+          "ready": true,
+          "missing": []
+        },
+        "Model Training": {
+          "ready": true,
+          "missing": []
+        },
+        "Model Performance": {
+          "ready": false,
+          "missing": [
+            "Data for symbols: NVDA, TSLA, GOOG, AAPL, MSFT, AMZN"
+          ]
+        },
+        "Case Studies": {
+          "ready": false,
+          "missing": [
+            "prediction details"
+          ]
+        }
+      },
+      "overall_readiness": 57.14285714285714
+    },
+    "recommendations": [],
+    "data_counts": {
+      "stock_data": {
+        "NVDA": 6275,
+        "TSLA": 3399,
+        "GOOG": 4874,
+        "AAPL": 10852,
+        "MSFT": 9526,
+        "AMZN": 6700
+      },
+      "news_data": {
+        "NVDA": 11862,
+        "TSLA": 10587,
+        "GOOG": 9930,
+        "AAPL": 9338,
+        "MSFT": 8737,
+        "AMZN": 5060
+      }
+    },
+    "database_ok": true,
+    "files_complete": true,
+    "data_quality_good": true,
+    "visualization_ready": false
+  }
+}

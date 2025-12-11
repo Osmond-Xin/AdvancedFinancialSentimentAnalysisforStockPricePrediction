@@ -1,0 +1,66 @@
+{
+  "overall_stats": {
+    "total_stocks": 6,
+    "stocks_meeting_target": 2,
+    "best_accuracy": 0.6181818181818182,
+    "average_accuracy": 0.5653033193836016,
+    "total_data_points": 4694,
+    "average_features": 40
+  },
+  "stock_performance": [
+    {
+      "symbol": "NVDA",
+      "accuracy": 0.5514018691588785,
+      "model_name": "Advanced_XGBoost",
+      "achieved_target": false,
+      "data_size": 1710,
+      "feature_count": 40
+    },
+    {
+      "symbol": "TSLA",
+      "accuracy": 0.53125,
+      "model_name": "Ensemble",
+      "achieved_target": false,
+      "data_size": 640,
+      "feature_count": 40
+    },
+    {
+      "symbol": "GOOG",
+      "accuracy": 0.5316455696202531,
+      "model_name": "Advanced_LightGBM",
+      "achieved_target": false,
+      "data_size": 1262,
+      "feature_count": 40
+    },
+    {
+      "symbol": "AAPL",
+      "accuracy": 0.5535714285714286,
+      "model_name": "Advanced_Sklearn_NN",
+      "achieved_target": false,
+      "data_size": 448,
+      "feature_count": 40
+    },
+    {
+      "symbol": "MSFT",
+      "accuracy": 0.6057692307692307,
+      "model_name": "Advanced_LightGBM",
+      "achieved_target": true,
+      "data_size": 414,
+      "feature_count": 40
+    },
+    {
+      "symbol": "AMZN",
+      "accuracy": 0.6181818181818182,
+      "model_name": "Advanced_Sklearn_NN",
+      "achieved_target": true,
+      "data_size": 220,
+      "feature_count": 40
+    }
+  ],
+  "model_distribution": {
+    "XGBoost": 1,
+    "LightGBM": 2,
+    "Neural Network": 2,
+    "Ensemble": 1
+  }
+}

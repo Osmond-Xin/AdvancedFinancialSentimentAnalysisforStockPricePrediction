@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "title": "Advanced Financial Sentiment Analysis System",
+    "description": "Stock price prediction using 7-dimensional emotion analysis",
+    "target_accuracy": 0.6,
+    "stocks_analyzed": 6,
+    "stocks_meeting_target": 2,
+    "best_accuracy": 0.6181818181818182,
+    "worst_accuracy": 0.53125,
+    "average_accuracy": 0.5653033193836016
+  },
+  "model_info": {
+    "algorithms_used": [
+      "XGBoost",
+      "LightGBM",
+      "Neural Networks",
+      "Ensemble"
+    ],
+    "feature_engineering": "50+ engineered features",
+    "emotion_dimensions": 7,
+    "emotion_types": [
+      "anger",
+      "disgust",
+      "fear",
+      "joy",
+      "neutral",
+      "sadness",
+      "surprise"
+    ],
+    "technical_indicators": [
+      "RSI",
+      "MACD",
+      "Bollinger Bands",
+      "SMA",
+      "EMA"
+    ],
+    "target_variable": "Next day price direction (binary classification)"
+  },
+  "data_sources": {
+    "stock_data_table": "MySQL stock_data table",
+    "news_data_table": "MySQL financial_news_symbol table",
+    "time_period": "Historical data analysis",
+    "prediction_horizon": "1 day ahead",
+    "train_test_split": "75% / 25%"
+  }
+}
